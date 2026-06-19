@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Landing Page" description="Cocais marketing landing — hero, claim marquee, SKU grid, CTA" -->
+<helmet>
+<script src="./ds-base.js"></script>
+<style>
+  body { margin: 0; background: #f5f9fb; }
+  * { box-sizing: border-box; }
+</style>
+</helmet>
+
+<div style="font-family: 'Inter', system-ui, sans-serif; color: #002938;">
+
+  <header style="position: sticky; top: 0; z-index: 40; background: #005b89; border-bottom: 1px solid rgba(255,255,255,0.12);">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; height: 68px;">
+      <img src="../../assets/logos/logo-cocais-white.svg" alt="Cocais" style="height: 30px; width: auto; display: block;" />
+      <nav style="display: flex; align-items: center; gap: 28px;">
+        <a href="#" style="color: #3be3ff; font-family: 'Inter', system-ui, sans-serif; font-weight: 550; font-size: 14px; text-decoration: none;">Início</a>
+        <a href="#" style="color: #fff; font-family: 'Inter', system-ui, sans-serif; font-weight: 550; font-size: 14px; text-decoration: none;">Pureza</a>
+        <a href="#" style="color: #fff; font-family: 'Inter', system-ui, sans-serif; font-weight: 550; font-size: 14px; text-decoration: none;">Revenda</a>
+        <a href="#" style="color: #fff; font-family: 'Inter', system-ui, sans-serif; font-weight: 550; font-size: 14px; text-decoration: none;">Contato</a>
+      </nav>
+      <x-import component-from-global-scope="CocaisDesignSystem_441152.Button" variant="wa" size="sm" href="https://wa.me/5598920033204" hint-size="180px,44px">Pedir no WhatsApp</x-import>
+    </div>
+  </header>
+
+  <section style="background: #fff; overflow: hidden;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 56px 28px;">
+      <div style="display: grid; grid-template-columns: 1fr 1.05fr; gap: 20px; align-items: center;">
+        <div>
+          <x-import component-from-global-scope="CocaisDesignSystem_441152.Eyebrow" tick="true" hint-size="280px,16px">Fonte Pirinã · São Luís — MA</x-import>
+          <h1 style="font-family: 'Neulis','NeulisAlt',system-ui,sans-serif; font-weight: 700; letter-spacing: -0.035em; line-height: 0.95; font-size: clamp(40px,5vw,66px); margin: 18px 0 0; color: #002938;">
+            <span style="color: #005b89;">água pura e</span> sem<br />adição <span style="color: #00a1c6;">de sais!</span>
+          </h1>
+          <p style="font-family: 'Inter',system-ui,sans-serif; font-size: 20px; line-height: 1.55; color: rgba(0,41,56,.64); max-width: 44ch; margin-top: 22px;">
+            A única água da Ilha 100% natural. Direto da Fonte Pirinã para o seu consumo!
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px;">
+            <x-import component-from-global-scope="CocaisDesignSystem_441152.Button" variant="wa" href="https://wa.me/5598920033204" hint-size="180px,48px">Faça seu pedido</x-import>
+            <x-import component-from-global-scope="CocaisDesignSystem_441152.Button" variant="ghost" hint-size="220px,48px">Conheça nossa qualidade</x-import>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: center;">
+          <img src="../../assets/mascote/cocalito-surpreso.png" alt="Cocalito" style="width: 100%; max-width: 380px; object-fit: contain; filter: drop-shadow(0 24px 48px rgba(0,41,56,0.18));" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <x-import component-from-global-scope="CocaisDesignSystem_441152.Marquee" variant="ink" items="{{ marqueeItems }}" hint-size="100%,48px"></x-import>
+
+  <section style="background: #fff; position: relative; overflow: hidden;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 80px 28px;">
+      <div style="display: grid; gap: 18px; margin-bottom: 44px;">
+        <h2 style="font-family: 'Neulis','NeulisAlt',system-ui,sans-serif; font-weight: 700; font-size: clamp(34px,4vw,52px); line-height: 1; letter-spacing: -0.03em; margin: 0; color: #002938;">
+          Quatro formatos. <span style="color: #005b89;">Uma única água.</span>
+        </h2>
+        <p style="font-family: 'Inter',system-ui,sans-serif; font-size: 20px; line-height: 1.55; color: rgba(0,41,56,.64); max-width: 54ch; margin: 0;">
+          A pureza da Fonte Pirinã em embalagens pensadas para casa, trabalho, treino e onde mais precisar.
+        </p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; grid-auto-rows: 1fr;">
+        <sc-for list="{{ produtos }}" as="p" hint-placeholder-count="4">
+          <x-import component-from-global-scope="CocaisDesignSystem_441152.ProductCard" idx="{{ p.idx }}" nome="{{ p.nome }}" tamanho="{{ p.tamanho }}" descricao="{{ p.descricao }}" img="{{ p.img }}" hint-size="100%,380px"></x-import>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: linear-gradient(135deg,#2f4a5e 0%,#005b89 100%); color: #fff;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 64px 28px; text-align: center;">
+      <h2 style="font-family: 'Neulis','NeulisAlt',system-ui,sans-serif; font-weight: 700; font-size: clamp(30px,4vw,46px); letter-spacing: -0.03em; margin: 0 0 26px; color: #fff;">
+        A floresta cuida da água que cuida <span style="color: #3be3ff;">da sua família.</span>
+      </h2>
+      <div style="display: flex; justify-content: center;">
+        <x-import component-from-global-scope="CocaisDesignSystem_441152.Button" variant="cyan" href="https://wa.me/5598920033204" hint-size="200px,48px">Faça seu pedido</x-import>
+      </div>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      marqueeItems: ["água 100% natural", "sem adição de sais", "fonte pirinã", "envase mecanizado", "mata dos cocais"],
+      produtos: [
+        { idx: "01", nome: "Pet 350ml", tamanho: "350ml", descricao: "Para lancheiras, eventos e reuniões. A Fonte Pirinã em formato que cabe em qualquer lugar.", img: "../../assets/products/pet-350ml-cut.png" },
+        { idx: "02", nome: "Pet 510ml", tamanho: "510ml", descricao: "Sua dose de saúde para o treino ou para o dia a dia no calor da Ilha.", img: "../../assets/products/pet-510ml-cut.png" },
+        { idx: "03", nome: "Pet 1,5L", tamanho: "1,5 litros", descricao: "Para almoços em família ou passeios. A leveza da fonte para compartilhar.", img: "../../assets/products/pet-1500ml-cut.png" },
+        { idx: "04", nome: "Garrafão", tamanho: "20 litros", descricao: "O preferido das casas e empresas de São Luís. Saúde em grande quantidade.", img: "../../assets/products/garrafao-20l-cut.png" },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

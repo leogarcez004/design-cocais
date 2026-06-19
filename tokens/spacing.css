@@ -1,0 +1,48 @@
+/* =========================================================================
+   Cocais — Spacing, radii, shadows, motion
+   Ported from the live site (src/styles.css).
+   ========================================================================= */
+
+:root {
+  /* ---- Spacing scale ------------------------------------------------------ */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Fluid vertical section rhythm */
+  --sec: clamp(44px, 8vw, 80px); /* @kind spacing */
+  --sec-sm: clamp(32px, 6vw, 56px); /* @kind spacing */
+
+  /* Layout rail */
+  --rail-max: 1200px; /* @kind spacing */
+  --rail-pad: 24px;
+
+  /* ---- Radii -------------------------------------------------------------- */
+  --radius-sm: 10px;
+  --radius-md: 12px; /* buttons */
+  --radius-lg: 14px; /* inputs */
+  --radius-xl: 16px; /* cards */
+  --radius-2xl: 24px; /* large media cards */
+  --radius-pill: 999px;
+
+  /* ---- Shadows ------------------------------------------------------------ */
+  --sh-card: rgba(17, 24, 39, 0.1) 0 0 0 1px, rgba(0, 41, 56, 0.04) 0 2px 4px -2px,
+    rgba(0, 41, 56, 0.04) 0 6px 12px -4px, rgba(0, 41, 56, 0.03) 0 16px 24px -10px;
+  --sh-float: rgba(17, 24, 39, 0.1) 0 0 0 1px, rgba(0, 91, 137, 0.12) 0 12px 28px -12px,
+    rgba(0, 41, 56, 0.1) 0 28px 52px -26px;
+  --sh-cta: rgba(0, 41, 56, 0.16) 0 1px 2px, rgba(0, 41, 56, 0.2) 0 10px 22px -10px;
+
+  /* ---- Motion ------------------------------------------------------------- */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1); /* @kind other */
+  --spring: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --dur-fast: 0.18s; /* @kind other */
+  --dur-med: 0.3s; /* @kind other */
+  --dur-slow: 0.7s; /* @kind other */
+}

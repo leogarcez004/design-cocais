@@ -1,0 +1,62 @@
+<!-- @dsCard group="Components" viewport="700x340" name="Buttons, Eyebrows & Badges" subtitle="Core actions and labels" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; background: var(--page); font-family: var(--font-sans); }
+  .wrap { padding: 28px; display: flex; flex-direction: column; gap: 22px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .dark { background: var(--primary); border-radius: 14px; padding: 18px; }
+  .lbl { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .ico { width: 16px; height: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap" id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+  const { Button, Eyebrow, Badge } = window.CocaisDesignSystem_441152;
+  const Wa = () => <svg className="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487 2.683 1.156 2.683.771 3.166.723.483-.048 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347Z"/></svg>;
+  function Demo() {
+    return (
+      <>
+        <div className="row">
+          <Button variant="wa"><Wa />Faça seu pedido</Button>
+          <Button variant="primary">Conheça o laboratório</Button>
+          <Button variant="cyan">Ver produtos</Button>
+          <Button variant="ghost">Saiba mais</Button>
+        </div>
+        <div className="row">
+          <Button variant="wa" size="sm"><Wa />Pedir agora</Button>
+          <Button variant="primary" size="sm">Detalhes</Button>
+          <Button variant="cyan" size="sm">510ml</Button>
+          <Button variant="ghost" size="sm" disabled>Indisponível</Button>
+        </div>
+        <div className="row dark">
+          <Button variant="ghost-dark">Trabalhe na Cocais</Button>
+          <Button variant="cyan" size="sm">Garrafão 20L</Button>
+        </div>
+        <div class="row" style={{ gap: 26 }}>
+          <Eyebrow tick>Fonte Pirinã · São Luís — MA</Eyebrow>
+          <Eyebrow tone="muted">01</Eyebrow>
+        </div>
+        <div className="row">
+          <Badge tone="cyan">sem adição de sais</Badge>
+          <Badge tone="solid">20 litros</Badge>
+          <Badge tone="mint">100% natural</Badge>
+          <Badge tone="outline">510ml</Badge>
+          <Badge tone="ink" dot>desde 1996</Badge>
+        </div>
+      </>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

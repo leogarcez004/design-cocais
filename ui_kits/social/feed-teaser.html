@@ -1,0 +1,42 @@
+<!-- @dsCard group="Social Templates" viewport="1080x1440" name="Feed 4:5 — Teaser" subtitle="Campanha: outline no topo, título minúsculo, corpo com ênfase" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  html, body { margin: 0; }
+  .art { width: 1080px; height: 1440px; position: relative; overflow: hidden; background: #00a8e8; }
+  /* faixa superior turquesa com outline + onda divisória */
+  .top { position: absolute; top: 0; left: 0; right: 0; height: 215px; overflow: hidden; background: #6fd0c0; }
+  .top .outline { font-family: var(--font-display); font-weight: 900; font-size: 250px; line-height: 1;
+    letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 3px #ffffff; opacity: 0.85;
+    white-space: nowrap; position: absolute; top: -40px; left: 40px; }
+  .top::after { content: ""; position: absolute; bottom: -2px; left: -5%; width: 110%; height: 70px;
+    background: #00a8e8; border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+  .body { position: absolute; top: 290px; left: 80px; right: 80px; }
+  h1 { font-family: var(--font-ui); font-weight: 900; font-size: 96px; line-height: 0.96;
+    letter-spacing: -0.01em; color: #fff; text-transform: lowercase; margin: 0; }
+  p { font-family: var(--font-ui); font-weight: 400; font-size: 41px; line-height: 1.32; color: #fff;
+    margin: 34px 0 0; max-width: 24ch; }
+  p strong { font-weight: 800; }
+  /* onda inferior */
+  .wave { position: absolute; bottom: 0; left: 0; right: 0; height: 130px; background: #6fd0c0;
+    border-radius: 100% 100% 0 0 / 100% 100% 0 0; transform: scaleX(1.4); }
+  .wave::before { content: ""; position: absolute; top: -34px; left: 0; right: 0; height: 60px;
+    background: #aef0e6; border-radius: 100% 100% 0 0 / 100% 100% 0 0; }
+</style>
+</head>
+<body>
+<div class="art">
+  <div class="top"><span class="outline">Cocais</span></div>
+  <div class="body">
+    <h1>algo novo está brotando na fonte pirinã!</h1>
+    <p>estamos nos <strong>transformando</strong> para acompanhar o seu ritmo, trazendo <strong>mais agilidade</strong> e um novo visual.</p>
+    <p>mas <strong>fique tranquilo,</strong> a essência da nossa fonte e a <strong>qualidade</strong> da única água 100% natural da ilha <strong>permanecem intactas.</strong></p>
+    <p><strong>aguarde</strong>, o que é <strong>puro</strong> vai ficar ainda <strong>melhor!</strong></p>
+  </div>
+  <div class="wave"></div>
+</div>
+</body>
+</html>

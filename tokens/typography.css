@@ -1,0 +1,42 @@
+/* =========================================================================
+   Cocais — Typography tokens
+   Display & body: Neulis. UI / rounded campaign: NeulisAlt. Mono eyebrows:
+   JetBrains Mono. Two title registers: institutional = Title Case + Neulis
+   Bold; campaign/social = lowercase + NeulisAlt.
+   ========================================================================= */
+
+:root {
+  /* ---- Families ----------------------------------------------------------- */
+  --font-display: "Neulis", "NeulisAlt", system-ui, sans-serif;
+  --font-body: "Neulis", system-ui, sans-serif;
+  --font-ui: "NeulisAlt", "Neulis", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  /* Live site uses Inter as the body/UI sans; Neulis is the brand body. */
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* ---- Fluid type scale (clamp: mobile → desktop) ------------------------- */
+  --type-display: clamp(48px, 8vw, 112px); /* hero display */
+  --type-hero: clamp(33px, 8.5vw, 66px); /* home h1 */
+  --type-h2: clamp(27px, 6vw, 56px);
+  --type-h3: clamp(24px, 3.4vw, 40px);
+  --type-lede: clamp(17px, 1.5vw, 20px);
+  --type-body: 16px;
+  --type-small: 13px;
+  --type-eyebrow: 11px;
+
+  /* ---- Weights ------------------------------------------------------------ */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+  --weight-black: 900;
+
+  /* ---- Tracking & leading ------------------------------------------------- */
+  --tracking-display: -0.045em;
+  --tracking-tight: -0.035em;
+  --tracking-eyebrow: 0.14em;
+  --leading-display: 0.95;
+  --leading-tight: 1;
+  --leading-body: 1.65;
+}

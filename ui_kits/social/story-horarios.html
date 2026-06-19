@@ -1,0 +1,55 @@
+<!-- @dsCard group="Social Templates" viewport="1080x1920" name="Story — Horários" subtitle="Institucional claro: logo, cartões de horário, família de SKUs, barra de contato" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  html, body { margin: 0; }
+  .art { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: #fff; }
+  .topwave { position: absolute; top: -40px; left: -5%; width: 110%; height: 150px;
+    background: linear-gradient(110deg, var(--brand-turquoise), var(--brand-sky)); border-radius: 0 0 50% 50% / 0 0 100% 100%; }
+  .logo { position: absolute; top: 130px; left: 0; right: 0; text-align: center; }
+  .logo .am { font-family: var(--font-display); font-weight: 700; font-size: 40px; color: var(--primary); letter-spacing: -0.01em; display: block; margin-bottom: -6px; }
+  .logo .am b { font-weight: 800; }
+  .logo img { height: 130px; width: auto; }
+  .panel { position: absolute; top: 380px; left: 0; right: 0; bottom: 0; background: #eef1f2; border-radius: 60px 60px 0 0; }
+  .head { position: absolute; top: 470px; left: 80px; right: 80px; text-align: center;
+    font-family: var(--font-display); font-weight: 500; font-size: 62px; line-height: 1.05; letter-spacing: -0.02em; color: var(--primary); }
+  .head b { font-weight: 800; }
+  .cards { position: absolute; top: 660px; left: 70px; right: 70px; display: flex; flex-direction: column; gap: 30px; }
+  .hcard { background: #fff; border-radius: 28px; padding: 34px; text-align: center; box-shadow: 0 10px 30px -16px rgba(0,41,56,0.18); }
+  .hcard .day { font-family: var(--font-display); font-weight: 500; font-size: 50px; color: var(--ink); letter-spacing: -0.02em; }
+  .hcard .day b { font-weight: 800; }
+  .hcard .hrs { font-family: var(--font-display); font-weight: 600; font-size: 48px; color: var(--secondary); margin-top: 8px; letter-spacing: -0.01em; }
+  .hrs .dot { color: var(--secondary); margin: 0 12px; }
+  .fam { position: absolute; bottom: 240px; left: 0; right: 0; height: 720px; display: flex; align-items: flex-end; justify-content: center; }
+  .fam .swoosh { position: absolute; bottom: 150px; left: -40px; width: 1160px; opacity: 0.9; }
+  .fam img.prod { position: relative; max-width: 860px; max-height: 100%; object-fit: contain; }
+  .bar { position: absolute; left: 70px; right: 70px; bottom: 90px; background: #fff; border-radius: 28px;
+    padding: 28px 44px; display: flex; flex-direction: column; gap: 12px; align-items: center; box-shadow: 0 10px 30px -16px rgba(0,41,56,0.2); }
+  .row { display: flex; align-items: center; gap: 16px; font-family: var(--font-display); font-weight: 700; font-size: 42px; color: var(--ink); }
+  .row svg { color: var(--primary); }
+</style>
+</head>
+<body>
+<div class="art">
+  <div class="topwave"></div>
+  <div class="logo"><span class="am">água <b>mineral</b></span><img src="../../assets/logos/logo-cocais.svg" alt="Cocais" /></div>
+  <div class="panel"></div>
+  <h2 class="head">confira <b>o melhor</b> horário<br />para te <b>atendermos:</b></h2>
+  <div class="cards">
+    <div class="hcard"><div class="day"><b>segunda</b> a <b>quinta</b></div><div class="hrs">07h às 11h <span class="dot">•</span> 13h às 16h</div></div>
+    <div class="hcard"><div class="day"><b>sexta</b>-feira</div><div class="hrs">07h às 11h <span class="dot">•</span> 13h às 15h</div></div>
+  </div>
+  <div class="fam">
+    <img class="swoosh" src="../../assets/graphics/onda-dupla-ciano.svg" alt="" />
+    <img class="prod" src="../../assets/products/todos-sku.png" alt="Linha completa Cocais" />
+  </div>
+  <div class="bar">
+    <span class="row"><svg width="38" height="38" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487 2.683 1.156 2.683.771 3.166.723.483-.048 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347Z"/></svg>(98) 92003-3204</span>
+    <span class="row" style="font-size:36px;"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>aguamineralcocais</span>
+  </div>
+</div>
+</body>
+</html>

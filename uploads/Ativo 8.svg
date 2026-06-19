@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<svg id="Camada_2" data-name="Camada 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 877.11 180.82">
+  <defs>
+    <clipPath id="clippath">
+      <path d="M544.36,0C380.01,0,221.05,93.1,59.05,93.1c-19.64,0-39.31-1.37-59.05-4.44,17.47,12.05,36.32,23.07,56.23,32.98,41.91,20.86,88.55,36.72,137.19,46.56,35.55,7.19,72.15,11.15,108.73,11.49,10.21.76,20.42,1.11,30.59,1.11,164.35,0,323.31-93.1,485.31-93.1,19.64,0,39.31,1.37,59.05,4.43-17.47-12.05-36.32-23.07-56.23-32.98-41.91-20.86-88.55-36.72-137.19-46.56-35.55-7.19-72.15-11.15-108.73-11.49-10.21-.76-20.42-1.11-30.59-1.11h0Z" style="fill: none;"></path>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect x="-1.25" y="-1.25" width="879.61" height="183.32" style="fill: none;"></rect>
+    </clipPath>
+  </defs>
+  <g id="Camada_1-2" data-name="Camada 1">
+    <g style="clip-path: url(#clippath);">
+      <g style="clip-path: url(#clippath-1);">
+        <image width="1833" height="383" transform="translate(-1.42 -1.35) scale(.48)"></image>
+      </g>
+    </g>
+  </g>
+</svg>

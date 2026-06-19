@@ -1,0 +1,32 @@
+<!-- @dsCard group="Brand" viewport="700x300" name="Biblioteca de fotos" subtitle="Fonte, sede, produto submerso e estilo de vida" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--page); padding: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  figure { margin: 0; position: relative; border-radius: 12px; overflow: hidden; height: 134px; box-shadow: var(--sh-card); }
+  img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  figcaption { position: absolute; left: 0; right: 0; bottom: 0; font-family: var(--font-mono); font-size: 9px;
+    letter-spacing: 0.06em; text-transform: uppercase; color: #fff; padding: 5px 8px;
+    background: linear-gradient(0deg, rgba(0,41,56,0.85), transparent); }
+  .row2 { margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <figure><img src="../assets/photos/fonte-mata.png" alt="" /><figcaption>fonte · mata dos cocais</figcaption></figure>
+  <figure><img src="../assets/photos/sede-aerea.png" alt="" /><figcaption>sede aérea</figcaption></figure>
+  <figure><img src="../assets/photos/garrafa-splash.png" alt="" /><figcaption>produto · splash</figcaption></figure>
+  <figure><img src="../assets/photos/bottle-underwater-1.png" alt="" /><figcaption>submerso</figcaption></figure>
+</div>
+<div class="grid row2">
+  <figure><img src="../assets/photos/bottle-underwater-2.png" alt="" /><figcaption>submerso · raios</figcaption></figure>
+  <figure><img src="../assets/photos/lifestyle-cozinha.png" alt="" /><figcaption>família · casa</figcaption></figure>
+  <figure><img src="../assets/photos/lifestyle-saoluis.png" alt="" /><figcaption>são luís · praia</figcaption></figure>
+  <figure style="background:var(--ink);display:flex;align-items:center;justify-content:center;"><img src="../assets/mascote/cocalito-pulando.png" alt="" style="object-fit:contain;padding:8px;" /><figcaption>cocalito · pulando</figcaption></figure>
+</div>
+</body>
+</html>

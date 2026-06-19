@@ -1,0 +1,20 @@
+<!-- @dsCard group="Brand" viewport="700x200" name="Logo — wordmark + wave" subtitle="Navy on light, white on water — never remove the wave" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; display: flex; height: 200px; }
+  .half { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; }
+  .light { background: var(--page); }
+  .dark { background: var(--grad-hero); }
+  img { width: 230px; height: auto; }
+  .tag { position: absolute; bottom: 12px; left: 16px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="half light"><img src="../assets/logos/logo-cocais.svg" alt="Cocais" /><span class="tag" style="color: var(--muted);">primary #005b89 · sobre claro</span></div>
+<div class="half dark"><img src="../assets/logos/logo-cocais-white.svg" alt="Cocais" /><span class="tag" style="color: rgba(255,255,255,0.8);">branco · sobre azul/foto</span></div>
+</body>
+</html>

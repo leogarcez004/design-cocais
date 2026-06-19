@@ -1,0 +1,23 @@
+<!-- @dsCard group="Brand" viewport="700x260" name="Onda dupla" subtitle="Assinatura gráfica — cheia e contorno, azul e ciano" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--page); padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center; }
+  .cell { display: flex; align-items: center; justify-content: center; padding: 14px; border-radius: 14px; }
+  .light { background: #eaf6fc; }
+  .dark { background: var(--ink); }
+  img { width: 80%; height: auto; display: block; }
+  .lab { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+  figure { margin: 0; text-align: center; }
+</style>
+</head>
+<body>
+<figure><div class="cell light"><img src="../assets/graphics/onda-dupla-azul.svg" alt="Onda azul cheia" /></div><figcaption class="lab">azul · cheia</figcaption></figure>
+<figure><div class="cell light"><img src="../assets/graphics/onda-dupla-azul-contorno.svg" alt="Onda azul contorno" /></div><figcaption class="lab">azul · contorno</figcaption></figure>
+<figure><div class="cell dark"><img src="../assets/graphics/onda-dupla-ciano.svg" alt="Onda ciano cheia" /></div><figcaption class="lab">ciano · cheia (s/ fundo escuro)</figcaption></figure>
+<figure><div class="cell dark"><img src="../assets/graphics/onda-dupla-ciano-contorno.svg" alt="Onda ciano contorno" /></div><figcaption class="lab">ciano · contorno</figcaption></figure>
+</body>
+</html>

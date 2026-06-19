@@ -1,0 +1,59 @@
+<!-- @dsCard group="Social Templates" viewport="1080x1920" name="Story — Vaga (turquesa)" subtitle="RH família verde/turquesa: mesmo layout, texto navy" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  html, body { margin: 0; }
+  .art { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: #5fd8c6; color: var(--ink); }
+  .top { position: absolute; top: 0; left: 0; right: 0; height: 250px; overflow: hidden; background: #169ee0; }
+  .top .outline { font-family: var(--font-display); font-weight: 900; font-size: 250px; line-height: 1;
+    letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 3px #ffffff; opacity: 0.45;
+    white-space: nowrap; position: absolute; top: -34px; left: 40px; }
+  .top::after { content: ""; position: absolute; bottom: -4px; left: -5%; width: 110%; height: 80px;
+    background: #5fd8c6; border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+  .content { position: absolute; top: 320px; left: 90px; right: 90px; }
+  h1 { font-family: var(--font-display); font-weight: 800; font-size: 132px; line-height: 0.92; letter-spacing: -0.03em; margin: 0; color: var(--ink); }
+  .role { font-family: var(--font-ui); font-weight: 800; font-size: 70px; line-height: 0.98; margin: 18px 0 0; color: var(--ink); }
+  .blk { font-family: var(--font-display); font-size: 41px; line-height: 1.32; margin: 40px 0 0; color: var(--ink); max-width: 30ch; }
+  .blk b { font-weight: 800; color: var(--ink); }
+  .addr { font-family: var(--font-display); font-weight: 700; font-size: 41px; line-height: 1.4; margin: 44px 0 0; color: var(--ink); }
+  .bar { position: absolute; left: 60px; bottom: 150px; display: flex; align-items: center; gap: 30px; }
+  .barcard { background: #fff; border-radius: 26px; padding: 26px 40px; display: flex; flex-direction: column; gap: 10px; }
+  .row { display: flex; align-items: center; gap: 14px; font-family: var(--font-display); font-weight: 700; font-size: 38px; color: var(--ink); }
+  .row svg { color: var(--primary); }
+  .barlogo { height: 90px; }
+  .waves { position: absolute; bottom: 0; left: 0; right: 0; height: 130px; }
+  .w1 { position: absolute; bottom: 0; left: -5%; width: 110%; height: 90px; background: #169ee0; border-radius: 100% 100% 0 0 / 100% 100% 0 0; }
+  .w2 { position: absolute; bottom: 30px; left: -5%; width: 110%; height: 60px; background: #aef0e6; border-radius: 100% 100% 0 0 / 100% 100% 0 0; opacity: 0.8; }
+</style>
+</head>
+<body>
+<template id="__bundler_thumbnail">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100" height="100" fill="#5fd8c6"/>
+    <text x="50" y="62" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#002938" text-anchor="middle">C</text>
+  </svg>
+</template>
+<div class="art">
+  <div class="top"><span class="outline">Cocais</span></div>
+  <div class="content">
+    <h1>Temos vagas!</h1>
+    <div class="role">Operador de<br />empilhadeira</div>
+    <p class="blk"><b>Requisito:</b> Ensino Médio Completo e experiência comprovada de 6 meses</p>
+    <p class="blk"><b>Residir Preferencialmente</b> nas proximidades da Cidade Olímpica, Jardim Tropical, Nova Terra, Mata, Matinha ou Vila Sarney.</p>
+    <p class="blk"><b>Envie seu currículo informando a vaga (Operador de Empilhadeira) para o nosso WhatsApp: (98) 92003-3204</b></p>
+    <p class="addr">Água Mineral Cocais<br />Estrada de Salinas N° 1 • Matinha<br />São José de Ribamar • MA<br />CEP: 65116-835</p>
+  </div>
+  <div class="bar">
+    <div class="barcard">
+      <span class="row"><svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487 2.683 1.156 2.683.771 3.166.723.483-.048 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347Z"/></svg>(98) 92003-3204</span>
+      <span class="row" style="font-size:32px;"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>aguamineralcocais</span>
+    </div>
+    <img class="barlogo" src="../../assets/logos/logo-cocais.svg" alt="Cocais" />
+  </div>
+  <div class="waves"><div class="w2"></div><div class="w1"></div></div>
+</div>
+</body>
+</html>

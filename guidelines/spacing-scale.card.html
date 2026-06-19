@@ -1,0 +1,28 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Spacing scale" subtitle="4 → 64px ramp + fluid section rhythm" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--page); padding: 26px; font-family: var(--font-mono); color: var(--ink); }
+  .ramp { display: flex; align-items: flex-end; gap: 10px; }
+  .bar { background: var(--secondary); border-radius: 3px 3px 0 0; width: 30px; }
+  .lab { font-size: 9px; color: var(--muted); text-align: center; margin-top: 6px; }
+  .note { font-size: 10px; color: var(--muted); margin-top: 16px; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="ramp">
+  <div><div class="bar" style="height: 4px;"></div><div class="lab">4</div></div>
+  <div><div class="bar" style="height: 8px;"></div><div class="lab">8</div></div>
+  <div><div class="bar" style="height: 12px;"></div><div class="lab">12</div></div>
+  <div><div class="bar" style="height: 16px;"></div><div class="lab">16</div></div>
+  <div><div class="bar" style="height: 24px;"></div><div class="lab">24</div></div>
+  <div><div class="bar" style="height: 32px;"></div><div class="lab">32</div></div>
+  <div><div class="bar" style="height: 48px;"></div><div class="lab">48</div></div>
+  <div><div class="bar" style="height: 64px;"></div><div class="lab">64</div></div>
+</div>
+<div class="note">--sec clamp(44→80px) · --sec-sm clamp(32→56px) · rail max 1200 · pad 24/36px</div>
+</body>
+</html>

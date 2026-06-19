@@ -1,0 +1,321 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/cards/**",
+              "components/core/**",
+              "components/forms/**",
+              "components/marketing/**",
+              "ui_kits/site/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Neulis|NeulisAlt|Inter|JetBrains Mono))/i]",
+        "message": "Font not provided by the design system. Available: Neulis, NeulisAlt, Inter, JetBrains Mono."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:tone|dot|children|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: tone, dot, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='tone'] > Literal[value!=/^(?:cyan|mint|solid|ink|outline|dark)$/]",
+        "message": "<Badge> tone must be one of 'cyan' | 'mint' | 'solid' | 'ink' | 'outline' | 'dark'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|block|href|as|children|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, block, href, as, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute > JSXIdentifier[name!=/^(?:pad|hover|children|key|ref|className|style|children)$/]",
+        "message": "<Card> doesn't accept that prop. Declared props: pad, hover, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ContactBar'] > JSXAttribute > JSXIdentifier[name!=/^(?:phone|instagram|logoSrc|key|ref|className|style|children)$/]",
+        "message": "<ContactBar> doesn't accept that prop. Declared props: phone, instagram, logoSrc."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Eyebrow'] > JSXAttribute > JSXIdentifier[name!=/^(?:tone|tick|children|key|ref|className|style|children)$/]",
+        "message": "<Eyebrow> doesn't accept that prop. Declared props: tone, tick, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Eyebrow'] > JSXAttribute[name.name='tone'] > Literal[value!=/^(?:primary|dark|muted)$/]",
+        "message": "<Eyebrow> tone must be one of 'primary' | 'dark' | 'muted'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Field'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|as|hint|error|options|children|key|ref|className|style|children)$/]",
+        "message": "<Field> doesn't accept that prop. Declared props: label, as, hint, error, options, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Field'] > JSXAttribute[name.name='as'] > Literal[value!=/^(?:input|textarea|select)$/]",
+        "message": "<Field> as must be one of 'input' | 'textarea' | 'select'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Marquee'] > JSXAttribute > JSXIdentifier[name!=/^(?:items|variant|reverse|key|ref|className|style|children)$/]",
+        "message": "<Marquee> doesn't accept that prop. Declared props: items, variant, reverse."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Marquee'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:ink|cyan)$/]",
+        "message": "<Marquee> variant must be one of 'ink' | 'cyan'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ProductCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:idx|nome|tamanho|descricao|img|floatDelay|key|ref|className|style|children)$/]",
+        "message": "<ProductCard> doesn't accept that prop. Declared props: idx, nome, tamanho, descricao, img, floatDelay."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='StatCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|label|note|key|ref|className|style|children)$/]",
+        "message": "<StatCard> doesn't accept that prop. Declared props: value, label, note."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "Card": {
+        "replaces": []
+      },
+      "ContactBar": {
+        "replaces": []
+      },
+      "Eyebrow": {
+        "replaces": []
+      },
+      "Field": {
+        "replaces": []
+      },
+      "Marquee": {
+        "replaces": []
+      },
+      "ProductCard": {
+        "replaces": []
+      },
+      "StatCard": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--accent",
+      "--bg",
+      "--brand-blue-deep",
+      "--brand-blue-mid",
+      "--brand-cyan-pale",
+      "--brand-green",
+      "--brand-sky",
+      "--brand-turquoise",
+      "--card",
+      "--cyan-pale",
+      "--danger",
+      "--dur-fast",
+      "--dur-med",
+      "--dur-slow",
+      "--ease",
+      "--font-body",
+      "--font-display",
+      "--font-mono",
+      "--font-sans",
+      "--font-ui",
+      "--grad-footer",
+      "--grad-hero",
+      "--grad-soft",
+      "--grad-water",
+      "--ink",
+      "--leading-body",
+      "--leading-display",
+      "--leading-tight",
+      "--mint",
+      "--muted",
+      "--page",
+      "--pedido",
+      "--primary",
+      "--radius-2xl",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-pill",
+      "--radius-sm",
+      "--radius-xl",
+      "--rail-max",
+      "--rail-pad",
+      "--rule",
+      "--sec",
+      "--sec-sm",
+      "--secondary",
+      "--sh-card",
+      "--sh-cta",
+      "--sh-float",
+      "--sky-light",
+      "--space-1",
+      "--space-10",
+      "--space-12",
+      "--space-16",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-8",
+      "--spring",
+      "--surface-card",
+      "--surface-ink",
+      "--surface-page",
+      "--surface-section",
+      "--text-body",
+      "--text-on-dark",
+      "--text-on-dark-muted",
+      "--text-strong",
+      "--tracking-display",
+      "--tracking-eyebrow",
+      "--tracking-tight",
+      "--type-body",
+      "--type-display",
+      "--type-eyebrow",
+      "--type-h2",
+      "--type-h3",
+      "--type-hero",
+      "--type-lede",
+      "--type-small",
+      "--wa",
+      "--weight-black",
+      "--weight-bold",
+      "--weight-extrabold",
+      "--weight-medium",
+      "--weight-regular",
+      "--weight-semibold"
+    ],
+    "tokenKinds": {
+      "--brand-green": "color",
+      "--brand-turquoise": "color",
+      "--brand-cyan-pale": "color",
+      "--brand-blue-deep": "color",
+      "--brand-blue-mid": "color",
+      "--brand-sky": "color",
+      "--ink": "color",
+      "--primary": "color",
+      "--secondary": "color",
+      "--accent": "color",
+      "--cyan-pale": "color",
+      "--sky-light": "color",
+      "--mint": "color",
+      "--page": "color",
+      "--bg": "color",
+      "--card": "color",
+      "--text-strong": "font",
+      "--text-body": "font",
+      "--muted": "color",
+      "--text-on-dark": "font",
+      "--text-on-dark-muted": "font",
+      "--rule": "color",
+      "--wa": "color",
+      "--pedido": "color",
+      "--danger": "color",
+      "--surface-page": "color",
+      "--surface-section": "color",
+      "--surface-card": "color",
+      "--surface-ink": "color",
+      "--grad-hero": "color",
+      "--grad-soft": "color",
+      "--grad-footer": "color",
+      "--grad-water": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--font-ui": "font",
+      "--font-mono": "font",
+      "--font-sans": "font",
+      "--type-display": "font",
+      "--type-hero": "font",
+      "--type-h2": "font",
+      "--type-h3": "font",
+      "--type-lede": "font",
+      "--type-body": "font",
+      "--type-small": "font",
+      "--type-eyebrow": "font",
+      "--weight-regular": "font",
+      "--weight-medium": "font",
+      "--weight-semibold": "font",
+      "--weight-bold": "font",
+      "--weight-extrabold": "font",
+      "--weight-black": "font",
+      "--tracking-display": "font",
+      "--tracking-tight": "font",
+      "--tracking-eyebrow": "font",
+      "--leading-display": "font",
+      "--leading-tight": "font",
+      "--leading-body": "font",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-8": "spacing",
+      "--space-10": "spacing",
+      "--space-12": "spacing",
+      "--space-16": "spacing",
+      "--sec": "spacing",
+      "--sec-sm": "spacing",
+      "--rail-max": "spacing",
+      "--rail-pad": "spacing",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-xl": "radius",
+      "--radius-2xl": "radius",
+      "--radius-pill": "radius",
+      "--sh-card": "color",
+      "--sh-float": "color",
+      "--sh-cta": "color",
+      "--ease": "other",
+      "--spring": "other",
+      "--dur-fast": "other",
+      "--dur-med": "other",
+      "--dur-slow": "other"
+    },
+    "fontFamilies": [
+      "Inter",
+      "JetBrains Mono",
+      "Neulis",
+      "NeulisAlt"
+    ]
+  }
+}

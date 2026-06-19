@@ -1,0 +1,52 @@
+<!-- @dsCard group="Social Templates" viewport="1080x1920" name="Story — Reactivation" subtitle="Campaign teaser: outline wordmark, lowercase headline, contact bar" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  html, body { margin: 0; }
+  .story { width: 1080px; height: 1920px; position: relative; overflow: hidden;
+    background: linear-gradient(165deg, #0a6f9e 0%, #024d77 55%, #002f4a 100%); }
+  .bubbles { position: absolute; inset: 0; background:
+    radial-gradient(circle at 78% 30%, rgba(157,228,248,0.35), transparent 32%),
+    radial-gradient(circle at 20% 62%, rgba(59,227,255,0.20), transparent 36%); }
+  .outline-band { position: absolute; top: 0; left: 0; right: 0; height: 280px; overflow: hidden;
+    background: linear-gradient(180deg, #7ed3c1, #58b9c9); display: flex; align-items: center; }
+  .outline { font-family: var(--font-display); font-weight: 900; font-size: 230px; line-height: 1;
+    letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 4px rgba(0,70,90,0.4);
+    white-space: nowrap; margin-left: 50px; }
+  .head { position: absolute; top: 360px; left: 70px; width: 600px;
+    font-family: var(--font-ui); font-weight: 900; font-size: 112px; line-height: 0.94;
+    letter-spacing: -0.01em; color: #fff; text-transform: lowercase;
+    text-shadow: 0 6px 30px rgba(0,0,0,0.35); }
+  .prod { position: absolute; right: -240px; bottom: 150px; height: 1180px; width: auto;
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.45)); }
+  .bar { position: absolute; left: 60px; bottom: 90px; display: flex; align-items: center; gap: 26px;
+    background: #fff; border-radius: 28px; padding: 26px 38px; box-shadow: 0 20px 50px -16px rgba(0,0,0,0.4); }
+  .rows { display: flex; flex-direction: column; gap: 12px; }
+  .row { display: flex; align-items: center; gap: 16px; font-family: var(--font-display);
+    font-weight: 700; font-size: 36px; color: var(--ink); }
+  .row svg { color: var(--primary); }
+  .barlogo { height: 64px; }
+  .sig-logo { position: absolute; left: 660px; bottom: 110px; height: 140px; width: auto; }
+  .wave { position: absolute; bottom: 0; left: 0; width: 100%; height: auto; opacity: 0.95; }
+</style>
+</head>
+<body>
+<div class="story">
+  <div class="bubbles"></div>
+  <div class="outline-band"><span class="outline">Cocais</span></div>
+  <h1 class="head">hey cliente estamos esperando por você!</h1>
+  <img class="prod" src="../../assets/products/garrafao-20l-cut.png" alt="Garrafão 20L" />
+  <div class="bar">
+    <div class="rows">
+      <span class="row"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487 2.683 1.156 2.683.771 3.166.723.483-.048 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347Z"/></svg>(98) 92003-3204</span>
+      <span class="row" style="font-size:30px;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>aguamineralcocais</span>
+    </div>
+  </div>
+  <img class="sig-logo" src="../../assets/logos/logo-cocais-white.svg" alt="Cocais" />
+  <img class="wave" src="../../assets/graphics/onda-dupla-ciano.svg" alt="" />
+</div>
+</body>
+</html>

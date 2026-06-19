@@ -1,0 +1,21 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Corner radii" subtitle="12 buttons · 14 inputs · 16 cards · 24 media" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); padding: 24px; display: flex; gap: 18px; align-items: flex-end; font-family: var(--font-mono); }
+  .item { text-align: center; }
+  .box { width: 92px; height: 70px; background: var(--card); border: 1px solid var(--rule); box-shadow: var(--sh-card); }
+  .lab { font-size: 10px; color: var(--muted); margin-top: 8px; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="item"><div class="box" style="border-radius: var(--radius-md);"></div><div class="lab">md · 12<br>botões</div></div>
+<div class="item"><div class="box" style="border-radius: var(--radius-lg);"></div><div class="lab">lg · 14<br>inputs</div></div>
+<div class="item"><div class="box" style="border-radius: var(--radius-xl);"></div><div class="lab">xl · 16<br>cards</div></div>
+<div class="item"><div class="box" style="border-radius: var(--radius-2xl);"></div><div class="lab">2xl · 24<br>mídia</div></div>
+<div class="item"><div class="box" style="border-radius: var(--radius-pill); width:70px;"></div><div class="lab">pill · 999<br>badges</div></div>
+</body>
+</html>

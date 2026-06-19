@@ -1,0 +1,19 @@
+<!-- @dsCard group="Spacing" viewport="700x180" name="Shadows" subtitle="Card · float (hover) · CTA" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); padding: 32px; display: flex; gap: 28px; align-items: center; justify-content: center; font-family: var(--font-mono); }
+  .item { text-align: center; }
+  .box { width: 130px; height: 84px; background: var(--card); border-radius: 16px; }
+  .lab { font-size: 10.5px; color: var(--muted); margin-top: 14px; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="item"><div class="box" style="box-shadow: var(--sh-card);"></div><div class="lab">--sh-card</div></div>
+<div class="item"><div class="box" style="box-shadow: var(--sh-float);"></div><div class="lab">--sh-float · hover</div></div>
+<div class="item"><div class="box" style="box-shadow: var(--sh-cta);"></div><div class="lab">--sh-cta</div></div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!-- @dsCard group="Social Templates" viewport="1960x1560" name="Feed landscape — Institucional" subtitle="Logo, claim, família de SKUs, barra de contato + QR" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  html, body { margin: 0; }
+  .art { width: 1960px; height: 1560px; position: relative; overflow: hidden;
+    background: radial-gradient(120% 100% at 30% 40%, #4bb8e8 0%, #1f93d6 55%, #0f6fb0 100%); }
+  .leaves { position: absolute; top: 0; right: 0; width: 620px; opacity: 0.18; }
+  /* logo num recorte branco arredondado no topo-esquerda */
+  .logobox { position: absolute; top: -120px; left: -120px; width: 920px; height: 470px;
+    background: #fff; border-radius: 0 0 60% 0 / 0 0 40% 0; }
+  .logo { position: absolute; top: 120px; left: 110px; height: 210px; width: auto; }
+  .claim { position: absolute; top: 450px; left: 110px; width: 660px;
+    font-family: var(--font-ui); font-size: 106px; line-height: 1.0; color: #fff; text-transform: lowercase; }
+  .claim b { font-weight: 800; } .claim .l { font-weight: 400; }
+  .fam { position: absolute; right: -30px; bottom: 60px; width: 1180px; height: 1280px; }
+  .fam .g { position: absolute; bottom: 120px; left: 240px; height: 1020px; filter: drop-shadow(0 30px 50px rgba(0,40,70,0.35)); }
+  .fam .b1 { position: absolute; bottom: 60px; left: 30px; height: 620px; }
+  .fam .b2 { position: absolute; bottom: 70px; left: 760px; height: 640px; }
+  .fam .b3 { position: absolute; bottom: 120px; left: 960px; height: 700px; }
+  .splash { position: absolute; bottom: 0; left: 0; right: 0; height: 200px;
+    background: linear-gradient(0deg, rgba(255,255,255,0.28), transparent); }
+  /* barra de contato + QR no rodapé esquerdo */
+  .barwrap { position: absolute; left: 0; bottom: 130px; display: flex; align-items: stretch; gap: 0; }
+  .bar { background: #fff; border-radius: 0 28px 28px 0; padding: 30px 54px 30px 110px; display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; align-items: center; gap: 18px; font-family: var(--font-display); font-weight: 700; font-size: 52px; color: var(--ink); }
+  .row svg { color: var(--primary); }
+  .qr { position: absolute; left: 470px; bottom: -118px; width: 210px; height: 210px;
+    border-radius: 18px; overflow: hidden; box-shadow: 0 10px 28px -14px rgba(0,41,56,0.4); }
+  .qr img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .corner { position: absolute; left: 0; bottom: 0; width: 440px; height: 200px; background: var(--ink); border-radius: 0 40px 0 0; }
+</style>
+</head>
+<body>
+<div class="art">
+  <img class="leaves" src="../../assets/graphics/folhas-azul.svg" alt="" />
+  <div class="logobox"></div>
+  <img class="logo" src="../../assets/logos/logo-cocais.svg" alt="Água Mineral Cocais" />
+  <p class="claim"><b>água mineral pura</b> <span class="l">por</span> <b>natureza</b> <span class="l">sem adição</span> <b>de</b> <span class="l">sais!</span></p>
+  <div class="fam">
+    <img class="b1" src="../../assets/products/pet-1500ml-cut.png" alt="" />
+    <img class="g" src="../../assets/products/garrafao-20l-cut.png" alt="Garrafão 20L" />
+    <img class="b2" src="../../assets/products/pet-510ml-cut.png" alt="" />
+    <img class="b3" src="../../assets/products/pet-350ml-cut.png" alt="" />
+  </div>
+  <div class="splash"></div>
+  <div class="corner"></div>
+  <div class="barwrap">
+    <div class="bar">
+      <span class="row"><svg width="50" height="50" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487 2.683 1.156 2.683.771 3.166.723.483-.048 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347Z"/></svg>(98) 92003-3204</span>
+      <span class="row" style="font-size:46px;"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>aguamineralcocais</span>
+    </div>
+    <div class="qr"><img src="../../assets/graphics/qrcode-oficial.png" alt="QR Code Cocais" /></div>
+  </div>
+</div>
+</body>
+</html>

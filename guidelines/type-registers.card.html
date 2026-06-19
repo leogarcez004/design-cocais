@@ -1,0 +1,29 @@
+<!-- @dsCard group="Type" viewport="700x250" name="Two title registers" subtitle="Institutional Title Case vs campaign lowercase" -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 0; display: flex; }
+  .half { flex: 1; padding: 26px; box-sizing: border-box; }
+  .inst { background: var(--page); color: var(--ink); }
+  .camp { background: var(--grad-hero); color: #fff; }
+  .tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; }
+  .inst-t { font-family: var(--font-display); font-weight: 700; font-size: 30px; letter-spacing: -0.03em; line-height: 1.02; margin: 14px 0 0; }
+  .camp-t { font-family: var(--font-ui); font-weight: 900; font-size: 34px; line-height: 0.98; margin: 14px 0 0; text-transform: lowercase; }
+</style>
+</head>
+<body>
+<div class="half inst">
+  <span class="tag">institucional / produto</span>
+  <p class="inst-t">Qualidade e confiança direto da fonte.</p>
+  <div class="tag" style="margin-top:16px;">Neulis Bold · Title Case</div>
+</div>
+<div class="half camp">
+  <span class="tag" style="color: var(--accent);">campanha / social</span>
+  <p class="camp-t">algo novo está brotando na fonte pirinã!</p>
+  <div class="tag" style="margin-top:16px; color: var(--accent);">NeulisAlt · minúsculas</div>
+</div>
+</body>
+</html>
